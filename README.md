@@ -1,143 +1,220 @@
 
-<!--
-  IKRAM ULLAH | MATRIX HACKER THEME
--->
+<!-- =====================================================
+     IKRAM ULLAH | HACKER TERMINAL GITHUB PROFILE
+     BLACK TERMINAL • MATRIX GREEN • CYBER STYLE
+====================================================== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,50:001a00,100:00ff41&text=IKRAM%20ULLAH&fontColor=00FF41&fontSize=65&animation=fadeIn&stroke=00FF41" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:000000,50:001500,100:00ff41&text=IKRAM%20ULLAH&fontColor=00FF41&fontSize=65&stroke=00FF41&animation=fadeIn" width="100%" />
 </p>
-
-<h3 align="center">
-  <code>[ SYSTEM ACCESS GRANTED ]</code>
-</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&size=22&duration=2000&pause=500&color=00FF41&center=true&vCenter=true&width=650&lines=Initializing+Developer+System...;Accessing+Digital+World...;Full+Stack+Developer;AI+Engineer+In+Progress;Think+Like+A+Hacker.+Build+Like+An+Engineer." />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&size=19&duration=1800&pause=500&color=00FF41&center=true&vCenter=true&width=750&lines=BOOTING+IKRAM_OS...;Loading+Developer+Environment...;Full-Stack+Developer+%7C+AI+Explorer;Access+Granted...;Welcome+To+My+Terminal+%3E_" />
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TERMINAL-ONLINE-00FF41?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/USER-IKRAM--ULLAH-00FF41?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/ENVIRONMENT-DEVELOPMENT-00FF41?style=flat-square&labelColor=000000" />
+</p>
+
+---
 
 ```text
-          .------------------------------------------------.
-          |           WELCOME TO MY TERMINAL               |
-          '------------------------------------------------'
-
-           USER     : IKRAM ULLAH
-           ID       : DEVELOPER_001
-           ACCESS   : AUTHORIZED
-           SPECIAL  : FULL-STACK DEVELOPMENT
-           INTEREST : ARTIFICIAL INTELLIGENCE
-           STATUS   : ONLINE 🟢
-
-           [ CODE ] [ CREATE ] [ INNOVATE ]
+┌───────────────────────────────────────────────────────────┐
+│                                                           │
+│   ██╗██╗  ██╗██████╗  █████╗ ███╗   ███╗                 │
+│   ██║██║ ██╔╝██╔══██╗██╔══██╗████╗ ████║                 │
+│   ██║█████╔╝ ██████╔╝███████║██╔████╔██║                 │
+│   ██║██╔═██╗ ██╔══██╗██╔══██║██║╚██╔╝██║                 │
+│   ██║██║  ██╗██║  ██║██║  ██║██║ ╚═╝ ██║                 │
+│                                                           │
+│             I K R A M   U L L A H                         │
+│                                                           │
+│          FULL-STACK DEVELOPER | AI EXPLORER               │
+│                                                           │
+│   [ SYSTEM ONLINE ]       [ ACCESS GRANTED ]              │
+│                                                           │
+└───────────────────────────────────────────────────────────┘
 ```
 
-## `01 // IDENTITY`
+## `root@ikram:~# whoami`
 
 ```bash
-┌──[ikram@matrix]─[~]
-└─$ cat about_me.txt
+┌──(ikram㉿kali)-[~]
+└─$ whoami
 
-> Name: Ikram Ullah
-> Education: BS Information Technology
-> Role: Full-Stack Developer
-> Passion: Building Digital Experiences
-> Exploring: AI & Machine Learning
-> Mission: Turning Ideas Into Reality
-> Status: Constantly Evolving...
+Ikram Ullah
+
+└─$ cat profile.conf
+
+NAME="Ikram Ullah"
+EDUCATION="BS Information Technology"
+ROLE="Full-Stack Web Developer"
+INTEREST="Artificial Intelligence"
+SPECIALIZATION="Web Development"
+MISSION="Build Intelligent Applications"
+STATUS="Learning | Coding | Innovating"
+
+└─$ echo $STATUS
+
+Learning | Coding | Innovating
 ```
 
-I'm a passionate developer building modern web applications and exploring the world of Artificial Intelligence.
+I'm a passionate Information Technology student and Full-Stack Developer who loves building modern web applications, solving problems, and exploring new technologies.
 
-I work across frontend and backend development, creating responsive interfaces, connecting APIs, managing databases, and developing practical digital solutions.
+My journey started with frontend development. Now I'm expanding into backend engineering, databases, APIs, and Artificial Intelligence.
 
-**My vision:** Become a skilled Full-Stack Developer and AI Engineer.
+My long-term mission is to become a professional **Full-Stack Developer and AI Engineer**.
 
-## `02 // TECH_ARMORY`
+---
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" />
-</p>
+## `root@ikram:~# ls /skills`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,python,cpp" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" />
-</p>
-
-```yaml
-FRONTEND:
-  - HTML / CSS
-  - JavaScript / TypeScript
-  - React / Next.js
-  - Tailwind CSS / Bootstrap
-
-BACKEND:
-  - Node.js
-  - Express.js
-  - REST APIs
-
-DATABASE:
-  - MongoDB
-  - MySQL
-
-AI_EXPLORATION:
-  - Python
-  - Machine Learning
-  - Generative AI
-  - LLM Integration
+```text
+/IKRAM/TECH_STACK
+│
+├── FRONTEND/
+│   ├── HTML
+│   ├── CSS
+│   ├── JAVASCRIPT
+│   ├── TYPESCRIPT
+│   ├── REACT
+│   ├── NEXT.JS
+│   ├── TAILWIND
+│   └── BOOTSTRAP
+│
+├── BACKEND/
+│   ├── NODE.JS
+│   ├── EXPRESS.JS
+│   └── REST_APIS
+│
+├── DATABASE/
+│   ├── MONGODB
+│   └── MYSQL
+│
+├── PROGRAMMING/
+│   ├── C++
+│   ├── PYTHON
+│   ├── JAVASCRIPT
+│   └── TYPESCRIPT
+│
+├── AI_LAB/
+│   ├── MACHINE_LEARNING
+│   ├── GENERATIVE_AI
+│   └── LLM_EXPLORATION
+│
+└── TOOLS/
+    ├── GIT
+    ├── GITHUB
+    ├── VS_CODE
+    ├── POSTMAN
+    └── VERCEL
 ```
 
-## `03 // DEPLOYED_PROJECTS`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,nodejs,express,mongodb,mysql,python,cpp,git,github,vscode,postman,vercel" />
+</p>
+
+---
+
+## `root@ikram:~# ./projects --list`
 
 ```bash
-[+] PROJECT_001 : UNIVERSAL LINK EDUCATION
-[+] PROJECT_002 : FASHION HUBB
-[+] PROJECT_003 : IKANOVA
-[+] PROJECT_004 : TO-DO APPLICATION
+[+] SCANNING PROJECT DIRECTORY...
+[+] 4 PROJECTS FOUND
+[+] LOADING PROJECT INFORMATION...
 ```
 
-| PROJECT | LIVE ACCESS |
-|:---|:---|
-| 🎓 Universal Link Education | [ACCESS](https://www.universallinkeducation.com/) |
-| 👔 Fashion Hubb | [ACCESS](https://fashion-hubb-silk.vercel.app/) |
-| 💎 Ikanova | [ACCESS](https://www.ikanova.com/) |
-| 📝 To-Do App | [ACCESS](https://to-do-app-blue-rho.vercel.app/) |
+**01 // UNIVERSAL LINK EDUCATION**
 
-## `04 // GITHUB_SURVEILLANCE`
+```text
+TYPE        : EDUCATION PLATFORM
+CATEGORY    : WEB DEVELOPMENT
+STATUS      : DEPLOYED
+LIVE_ACCESS : https://www.universallinkeducation.com/
+```
+
+**02 // FASHION HUBB**
+
+```text
+TYPE        : E-COMMERCE
+CATEGORY    : MEN'S FASHION
+STATUS      : DEPLOYED
+LIVE_ACCESS : https://fashion-hubb-silk.vercel.app/
+```
+
+**03 // IKANOVA**
+
+```text
+TYPE        : BUSINESS WEBSITE
+CATEGORY    : WEB DEVELOPMENT
+STATUS      : DEPLOYED
+LIVE_ACCESS : https://www.ikanova.com/
+```
+
+**04 // TO-DO APPLICATION**
+
+```text
+TYPE        : TASK MANAGEMENT
+TECH        : REACT
+STATUS      : DEPLOYED
+LIVE_ACCESS : https://to-do-app-blue-rho.vercel.app/
+```
+
+---
+
+## `root@ikram:~# ./github-stats`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ikram35&show_icons=true&theme=chartreuse-dark&bg_color=000000&title_color=00FF41&text_color=00FF41&icon_color=00FF41&border_color=003300" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ikram35&layout=compact&theme=chartreuse-dark&bg_color=000000&title_color=00FF41&text_color=00FF41&border_color=003300" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ikram35&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=00FF41" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ikram35&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00FF41&text_color=00FF41" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ikram35&theme=dark&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=00AA33&hide_border=true" width="70%" />
+  <img src="https://streak-stats.demolab.com?user=ikram35&theme=dark&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=00AA33" width="75%" />
 </p>
 
-## `05 // NEXT_OBJECTIVES`
+---
+
+## `root@ikram:~# cat future_missions.txt`
 
 ```python
-class FutureDeveloper:
+#!/usr/bin/env python3
 
-    def __init__(self):
-        self.goals = [
-            "Master Full-Stack Development",
-            "Build Scalable Applications",
-            "Master Next.js & TypeScript",
-            "Learn Machine Learning",
-            "Explore Generative AI",
-            "Develop AI-Powered Products"
-        ]
+missions = {
+    "FULL_STACK": [
+        "Master React & Next.js",
+        "Advanced TypeScript",
+        "Scalable Backend Architecture",
+        "Database Engineering",
+        "Production-Level Applications"
+    ],
 
-    def execute(self):
-        for goal in self.goals:
-            print("[MISSION ACTIVE] " + goal)
+    "ARTIFICIAL_INTELLIGENCE": [
+        "Python for AI",
+        "Machine Learning",
+        "Deep Learning Fundamentals",
+        "Generative AI",
+        "Large Language Models",
+        "AI-Powered Web Applications"
+    ]
+}
 
-FutureDeveloper().execute()
+print("INITIALIZING FUTURE MISSIONS...\n")
+
+for department, objectives in missions.items():
+    print(f"\n[{department}]")
+
+    for objective in objectives:
+        print(f"  [+] {objective}")
+
+print("\n[SYSTEM] ALL MISSIONS IN PROGRESS.")
 ```
 
-## `06 // ESTABLISH_CONNECTION`
+---
+
+## `root@ikram:~# ./connect.sh`
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ikram-ullah-07658536b/">
@@ -148,8 +225,20 @@ FutureDeveloper().execute()
   </a>
 </p>
 
+```bash
+┌──(ikram㉿kali)-[~]
+└─$ echo "Thanks for visiting my terminal!"
+
+[+] CONNECTION ESTABLISHED
+[+] KEEP LEARNING
+[+] KEEP BUILDING
+[+] NEVER STOP INNOVATING
+
+root@ikram:~# _
+```
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:001a00,100:000000&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:001500,100:00FF41&height=120&section=footer" width="100%" />
 </p>
 
 <p align="center">
@@ -157,9 +246,9 @@ FutureDeveloper().execute()
 </p>
 
 <h3 align="center">
-  <code>ACCESS THE FUTURE. BUILD THE IMPOSSIBLE.</code>
+  <code>ROOTED IN CODE // DRIVEN BY INNOVATION</code>
 </h3>
 
 <p align="center">
-  🟢 SYSTEM ONLINE | ⚡ DEVELOPER MODE ACTIVE
+  🟢 SYSTEM ONLINE • DEVELOPER MODE ACTIVE • 2026
 </p>
