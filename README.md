@@ -1,226 +1,229 @@
 
-<!-- ==============================================
-     IKRAM ULLAH // CYBER TERMINAL PROFILE
-     THEME: BLACK × MATRIX GREEN × KALI LINUX
-=============================================== -->
+<!--
+    IKRAM_OS // v2.6
+    TERMINAL INTERFACE
+    AUTHORIZED ACCESS ONLY
+-->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,50:001500,100:00FF41&text=IKRAM%20ULLAH&fontColor=00FF41&fontSize=65&stroke=00FF41&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=180&color=000000&text=I%20K%20R%20A%20M&fontSize=75&fontColor=00FF41&stroke=00FF41&strokeWidth=1&desc=SYSTEM%20ONLINE%20%2F%2F%20ACCESS%20GRANTED&descSize=14&descAlignY=80"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=22&duration=2200&pause=700&color=00FF41&center=true&vCenter=true&width=850&lines=%5BSYSTEM%5D+Initializing+IKRAM_OS...;%5BOK%5D+Developer+Environment+Loaded;%5BOK%5D+Establishing+Secure+Connection;Full-Stack+Developer+%7C+AI+Explorer;Access+Granted.+Welcome+to+my+Terminal." />
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=2000&pause=500&color=00FF41&background=000000&center=true&vCenter=true&width=850&height=65&lines=%3E+Initializing+IKRAM_OS...;%3E+Loading+kernel+modules...;%3E+Establishing+encrypted+connection...;%3E+Identity+verified%3A+IKRAM;%3E+ACCESS+GRANTED;%3E+Welcome+to+the+mainframe_"/>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF41?style=flat-square&labelColor=000000"/>
-<img src="https://img.shields.io/badge/ACCESS-GRANTED-00FF41?style=flat-square&labelColor=000000"/>
-<img src="https://img.shields.io/badge/MODE-DEVELOPER-00FF41?style=flat-square&labelColor=000000"/>
-<img src="https://komarev.com/ghpvc/?username=ikram35&label=VISITORS&color=00aa41&style=flat-square"/>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00FF41?style=flat-square&labelColor=000000"/>
+<img src="https://img.shields.io/badge/ACCESS-AUTHORIZED-00FF41?style=flat-square&labelColor=000000"/>
+<img src="https://img.shields.io/badge/SHELL-BASH-00FF41?style=flat-square&labelColor=000000"/>
+<img src="https://komarev.com/ghpvc/?username=ikram35&color=00aa41&style=flat-square&label=CONNECTIONS"/>
 
 </div>
 
----
-
 ```text
-╔══════════════════════════════════════════════════════╗
-║                                                      ║
-║   ██╗██╗  ██╗██████╗  █████╗ ███╗   ███╗              ║
-║   ██║██║ ██╔╝██╔══██╗██╔══██╗████╗ ████║              ║
-║   ██║█████╔╝ ██████╔╝███████║██╔████╔██║              ║
-║   ██║██╔═██╗ ██╔══██╗██╔══██║██║╚██╔╝██║              ║
-║   ██║██║  ██╗██║  ██║██║  ██║██║ ╚═╝ ██║              ║
-║   ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝              ║
-║                                                      ║
-║              I K R A M   U L L A H                   ║
-║                                                      ║
-║         CODE. CREATE. LEARN. INNOVATE.                ║
-║                                                      ║
-║   [ STATUS: ONLINE ]     [ ACCESS: GRANTED ]          ║
-╚══════════════════════════════════════════════════════╝
+╔══════════════════════════════════════════════════════════╗
+║                 IKRAM_OS // TERMINAL                     ║
+╠══════════════════════════════════════════════════════════╣
+║                                                          ║
+║     ██╗██╗  ██╗██████╗  █████╗ ███╗   ███╗                ║
+║     ██║██║ ██╔╝██╔══██╗██╔══██╗████╗ ████║                ║
+║     ██║█████╔╝ ██████╔╝███████║██╔████╔██║                ║
+║     ██║██╔═██╗ ██╔══██╗██╔══██║██║╚██╔╝██║                ║
+║     ██║██║  ██╗██║  ██║██║  ██║██║ ╚═╝ ██║                ║
+║     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝                ║
+║                                                          ║
+║     USER       : IKRAM ULLAH                             ║
+║     INTERFACE  : DEVELOPER TERMINAL                      ║
+║     STATUS     : ACTIVE                                  ║
+║     PROTOCOL   : CODE // LEARN // BUILD                  ║
+║                                                          ║
+╚══════════════════════════════════════════════════════════╝
 ```
 
-## `┌──(ikram㉿terminal)-[~]`
-## `└─$ sudo ./initialize.sh`
+## `root@ikram:~# boot --verbose`
 
 ```diff
-+ [ OK ] Initializing developer environment
-+ [ OK ] Loading programming modules
-+ [ OK ] Connecting to GitHub network
-+ [ OK ] Starting artificial intelligence lab
-+ [ OK ] Establishing secure connection
-! [INFO] Learning process running continuously
-+ [ OK ] All systems operational
++ [  OK  ] Initializing IKRAM_OS kernel
++ [  OK  ] Mounting developer filesystem
++ [  OK  ] Loading programming modules
++ [  OK  ] Starting backend services
++ [  OK  ] Initializing neural network laboratory
++ [  OK  ] Establishing GitHub connection
++ [  OK  ] Verifying user identity
++ [  OK  ] Authentication successful
 
-[ SYSTEM READY ]
+! [ INFO ] Knowledge acquisition process running
+! [ INFO ] Learning daemon active
+
+- [ WARN ] Knowledge limit not found
+
++ [ READY ] SYSTEM FULLY OPERATIONAL
 ```
 
 ---
 
-## `> whoami`
+## `root@ikram:~# cat /etc/identity`
 
-```bash
-┌──(ikram㉿terminal)-[~]
-└─$ cat /etc/profile
+```ini
+[IDENTITY]
+name           = "Ikram Ullah"
+alias          = "ikram35"
+education      = "BS Information Technology"
+occupation     = "Full-Stack Developer"
+specialization = "Web Engineering"
+research       = "Artificial Intelligence"
+location       = "Pakistan"
 
-USERNAME      : ikram35
-NAME          : Ikram Ullah
-EDUCATION     : BS Information Technology
-ROLE          : Full-Stack Developer
-FOCUS         : Web Development & Artificial Intelligence
-LOCATION      : Pakistan
-STATUS        : Learning and Building
-MISSION       : Engineering Intelligent Applications
+[SYSTEM]
+status         = ACTIVE
+mode           = DEVELOPMENT
+learning       = CONTINUOUS
+mission        = BUILD_INTELLIGENT_SYSTEMS
+shutdown       = DISABLED
 ```
-
-```python
-class Developer:
-
-    def __init__(self):
-        self.name = "Ikram Ullah"
-        self.username = "ikram35"
-        self.role = "Full-Stack Developer"
-        self.interests = [
-            "Software Engineering",
-            "Artificial Intelligence",
-            "Web Development",
-            "Problem Solving"
-        ]
-
-    def current_mission(self):
-        return "Build. Learn. Innovate. Repeat."
-
-    def mindset(self):
-        while True:
-            self.learn()
-            self.build()
-            self.improve()
-```
-
-> I am an Information Technology student and Full-Stack Developer passionate about building modern applications, exploring Artificial Intelligence, and transforming ideas into meaningful software.
 
 ---
 
-## `> neofetch --developer`
+## `root@ikram:~# neofetch`
 
 ```text
-       .--.          ikram@developer
-      |o_o |         -------------------------
-      |:_/ |         OS       : IKRAM_OS
-     //   \ \        Shell    : Developer Terminal
-    (|     | )       Editor   : VS Code
-   /'\_   _/`\       Domain   : Full-Stack Development
-   \___)=(___/       Focus    : Artificial Intelligence
-                     Kernel   : Continuous Learning
-                     Status   : Online
-                     Mission  : Never Stop Building
+                    /\
+                   /  \           root@ikram
+                  /    \          ------------------------
+                 /      \         OS       : IKRAM_OS
+                /   /\   \        Kernel   : Knowledge
+               /   /  \   \       Shell    : Bash
+              /   /    \   \      Editor   : VS Code
+             /   /      \   \     CPU      : Logic
+            /___/        \___\    Memory   : Experience
+                                  Runtime  : JavaScript
+                                  AI Core  : Python
+                                  Uptime   : Continuous
+                                  Status   : ONLINE
 
-                     [████████████████░░░░] LOADING
+              [■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■]
 ```
 
 ---
 
-## `> ls -la /usr/tech-stack`
+## `root@ikram:~# tree /usr/bin/skills`
 
 ```text
-/usr/tech-stack/
+/usr/bin/skills
 │
-├── frontend/
-│   ├── HTML5
-│   ├── CSS3
-│   ├── JavaScript
-│   ├── TypeScript
-│   ├── React.js
-│   ├── Next.js
-│   ├── Tailwind CSS
-│   └── Bootstrap
+├── [01] FRONTEND
+│   ├── html5
+│   ├── css3
+│   ├── javascript
+│   ├── typescript
+│   ├── react
+│   ├── nextjs
+│   ├── tailwindcss
+│   └── bootstrap
 │
-├── backend/
-│   ├── Node.js
-│   ├── Express.js
-│   └── REST APIs
+├── [02] BACKEND
+│   ├── nodejs
+│   ├── express
+│   └── rest-api
 │
-├── database/
-│   ├── MongoDB
-│   └── MySQL
+├── [03] DATABASE
+│   ├── mongodb
+│   └── mysql
 │
-├── programming/
-│   ├── Python
-│   ├── C++
-│   ├── JavaScript
-│   └── TypeScript
+├── [04] LANGUAGES
+│   ├── python
+│   ├── cpp
+│   ├── javascript
+│   └── typescript
 │
-├── artificial-intelligence/
-│   ├── Machine Learning
-│   ├── Generative AI
-│   └── Large Language Models
+├── [05] AI_RESEARCH
+│   ├── machine-learning
+│   ├── deep-learning
+│   ├── generative-ai
+│   └── large-language-models
 │
-└── developer-tools/
-    ├── Git
-    ├── GitHub
-    ├── VS Code
-    ├── Postman
-    └── Vercel
+└── [06] UTILITIES
+    ├── git
+    ├── github
+    ├── vscode
+    ├── postman
+    └── vercel
 ```
 
 <div align="center">
 
-### `[ FRONTEND MODULES ]`
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark&perline=8"/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,python,cpp,git,github&theme=dark&perline=8"/>
 
-### `[ BACKEND & DATABASE MODULES ]`
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark"/>
-
-### `[ PROGRAMMING LANGUAGES ]`
-
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts&theme=dark"/>
-
-### `[ DEVELOPMENT TOOLS ]`
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=vscode,postman,vercel&theme=dark"/>
 
 </div>
 
 ---
 
-## `> cat /var/log/learning.log`
+## `root@ikram:~# ps aux --developer`
 
-```yaml
-learning_process:
-  status: RUNNING
-  priority: HIGH
-
-  full_stack:
-    - Advanced React and Next.js
-    - TypeScript
-    - Backend Architecture
-    - Database Engineering
-    - Scalable Applications
-
-  artificial_intelligence:
-    - Python for AI
-    - Machine Learning
-    - Deep Learning
-    - Generative AI
-    - Large Language Models
-    - AI-Powered Applications
-
-  computer_science:
-    - Data Structures
-    - Algorithms
-    - Object-Oriented Programming
-    - Problem Solving
-
-  termination_condition: NEVER
+```text
+PID    USER     PROCESS                 STATUS
+────────────────────────────────────────────────
+001    ikram    fullstack.service       ACTIVE
+002    ikram    frontend.engine         ACTIVE
+003    ikram    backend.engine          ACTIVE
+004    ikram    database.manager        ACTIVE
+005    ikram    python.runtime          ACTIVE
+006    ikram    dsa.practice            RUNNING
+007    ikram    machine.learning        LEARNING
+008    ikram    generative.ai           LEARNING
+009    ikram    llm.research            LEARNING
+010    ikram    problem.solver          RUNNING
+011    ikram    knowledge.daemon        PERSISTENT
+────────────────────────────────────────────────
+11 processes. Learning never terminates.
 ```
 
 ---
 
-## `> ./github_analytics.sh`
+## `root@ikram:~# cat /opt/ai/research.py`
 
-```bash
-[+] Connecting to GitHub API...
-[+] Fetching developer statistics...
-[+] Generating activity report...
+```python
+#!/usr/bin/env python3
+
+class IntelligenceLab:
+
+    def __init__(self):
+        self.operator = "ikram35"
+        self.status = "ACTIVE"
+
+        self.research = {
+            "machine_learning": "learning",
+            "deep_learning": "exploring",
+            "generative_ai": "learning",
+            "large_language_models": "exploring",
+            "ai_agents": "researching",
+            "mcp_servers": "exploring"
+        }
+
+    def execute(self):
+        for module, status in self.research.items():
+            print(f"[+] {module} :: {status}")
+
+        return "[SYSTEM] Intelligence evolving..."
+
+
+if __name__ == "__main__":
+    lab = IntelligenceLab()
+    print(lab.execute())
+```
+
+---
+
+## `root@ikram:~# git telemetry --live`
+
+```text
+[+] Connecting to remote GitHub server...
+[+] Retrieving contribution history...
+[+] Analyzing language distribution...
+[+] Rendering telemetry dashboard...
+[✓] Connection established.
 ```
 
 <div align="center">
@@ -229,60 +232,46 @@ learning_process:
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ikram35&layout=compact&hide_border=true&bg_color=000000&title_color=00FF41&text_color=00FF41"/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=ikram35&theme=dark&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=00AA33"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=ikram35&theme=dark&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=00AA33&currStreakNum=00FF41&sideNums=00FF41"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ikram35&bg_color=000000&color=00FF41&line=00FF41&point=FFFFFF&area=true&area_color=003B00&hide_border=true&custom_title=SYSTEM%20ACTIVITY%20MONITOR"/>
 
 </div>
 
 ---
 
-## `> monitor --github-activity`
+## `root@ikram:~# cat /var/log/objectives.log`
 
-<div align="center">
+```diff
++ [ACTIVE]   Full-Stack Engineering
++ [ACTIVE]   Data Structures & Algorithms
++ [ACTIVE]   Backend Architecture
++ [ACTIVE]   Database Engineering
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ikram35&bg_color=000000&color=00FF41&line=00FF41&point=FFFFFF&area=true&area_color=003B00&hide_border=true&custom_title=DEVELOPER%20ACTIVITY%20MONITOR"/>
+! [LEARNING] Machine Learning
+! [LEARNING] Deep Learning
+! [LEARNING] Generative AI
+! [RESEARCH] Large Language Models
+! [RESEARCH] AI Agents
+! [RESEARCH] Model Context Protocol
 
-</div>
-
----
-
-## `> cat /etc/developer_mindset`
-
-```c
-#include <stdio.h>
-
-int main() {
-
-    while (1) {
-        learn();
-        code();
-        debug();
-        build();
-        innovate();
-    }
-
-    return 0;
-}
+# PRIMARY OBJECTIVE:
+# Engineer intelligent, scalable software systems.
 ```
 
-<div align="center">
-
-**`ERRORS ARE LESSONS. BUGS ARE CHALLENGES. CODE IS POWER.`**
-
-</div>
-
 ---
 
-## `> ./establish_connection.sh`
+## `root@ikram:~# netstat --connections`
 
-```bash
-┌──(ikram㉿terminal)-[~]
-└─$ ./connect.sh
+```text
+PROTOCOL    ENDPOINT       STATE
+──────────────────────────────────────
+HTTPS       GITHUB         ESTABLISHED
+HTTPS       LINKEDIN       AVAILABLE
+HTTPS       INSTAGRAM      AVAILABLE
+──────────────────────────────────────
 
-[+] Searching available communication channels...
-[+] LinkedIn channel detected
-[+] Instagram channel detected
-[+] GitHub channel detected
-[+] Ready to establish connection
+[+] Communication channels initialized.
 ```
 
 <div align="center">
@@ -303,33 +292,24 @@ int main() {
 
 ---
 
-<div align="center">
+## `root@ikram:~# exit`
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=The+future+is+written+in+code.;Stay+curious.+Stay+consistent.;Never+stop+learning.;Connection+terminated..."/>
+```text
+[+] Saving terminal session...
+[+] Unmounting temporary filesystem...
+[+] Closing remote connection...
 
-</div>
+01001001 01001011 01010010 01000001 01001101
 
-```bash
-┌──(ikram㉿terminal)-[~]
-└─$ exit
+Connection terminated.
 
-[+] Saving session...
-[+] Developer profile loaded successfully.
-[+] Thanks for visiting my terminal.
-
-Connection closed.
-
-ikram@terminal:~$ █
+root@ikram:~# █
 ```
 
 <div align="center">
 
-`01001001 01001011 01010010 01000001 01001101`
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=17&duration=2500&pause=500&color=00FF41&background=000000&center=true&vCenter=true&width=700&lines=EOF+%2F%2F+END+OF+TRANSMISSION;KNOWLEDGE+IS+POWER;THE+TERMINAL+NEVER+SLEEPS"/>
 
-### `ROOTED IN CODE // DRIVEN BY INNOVATION`
-
-<img src="https://img.shields.io/badge/SYSTEM-OPERATIONAL-00FF41?style=flat-square&labelColor=000000"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:001500,100:00FF41&height=130&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=70&color=000000&section=footer&text=END%20OF%20TRANSMISSION&fontSize=15&fontColor=00FF41"/>
 
 </div>
